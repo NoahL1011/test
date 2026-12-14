@@ -6,10 +6,24 @@ Instructor: Burgess
 """
 
 import random
-X=(random.randint(1,100))
+total=0
+x=(random.randint(1,100))
+print (x)
+y=-1
+while y!=x:
+    y = int(input("enter a non negative whole number you geek."))
+    total+=1
+    if y < x:
+        print("too low, try again!")
 
+    elif y > x:
+        print("too high, try again!")
 
-x=int(input("enter a non negative whole number you geek."))
+    elif y == x:
+        print("correct!")
+
+print("your total amount of guesses was:")
+print(total)
 
 
 
