@@ -11,9 +11,9 @@ def n_fibonacci():
     y=1
     for _ in range(n):
         print(x)
-        x=y
-        y=x+y
-        print(n)
+        x,y=y,x+y
+
+
 
 
 # You should not need to change any code below this point
